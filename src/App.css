@@ -8,6 +8,10 @@
   }
 }
 
+#main{
+  padding: 24px 16px;
+}
+
 #center {
   display: flex;
   flex-direction: column;
