@@ -1,4 +1,16 @@
 
+#top{
+  background-color: brown;
+}
+
+#middle{
+  background-color:cadetblue
+}
+
+#bottom{
+  background-color: blueviolet;
+}
+
 #center {
   display: flex;
   flex-direction: column;
