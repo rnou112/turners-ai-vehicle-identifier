@@ -1,14 +1,11 @@
 
-#top{
-  background-color: brown;
-}
-
-#middle{
-  background-color:cadetblue
-}
-
-#bottom{
-  background-color: blueviolet;
+#segment{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  img{
+    width:100%;
+  }
 }
 
 #center {

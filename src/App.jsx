@@ -1,17 +1,16 @@
 import './App.css'
+import header from './assets/header.png';
+import navbar from './assets/navbar.png';
+import hero from './assets/hero.png';
 
 function App() {
 
   return (
     <>
-      <div id="top">
-        <h1>top</h1>
-      </div>
-      <div id="middle">
-        <h1>middle</h1>
-      </div>
-      <div id="bottom">
-        <h1>bottom</h1>
+      <div id="segment">
+        <img src={header} alt="Header" />
+        <img src={navbar} alt="Navbar" />
+        <img src={hero} alt="Hero" />
       </div>
     </>
   )
