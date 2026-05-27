@@ -14,13 +14,18 @@ function CalculatePremium() {
             A premium is the amount of money you pay for insurance protection. This amount can vary depending on several factors.
             Upload the picture of your vehicle and calculate the premium here.
         </span>
-        <div id="image-uploader">
-            <h3>Upload the picture of your vehicle</h3>
-            <div id="input-group">
-                <input type="file" id="file-input"/>
-                <label id="file-label" for="file-input">Click here to select image</label>              
-                <button type="submit">Upload picture</button>
-            </div>          
+        <div id="tab">
+          <h3>Enter details and calculate premium</h3>
+        </div>
+        <div id="outer">
+          <div id="inner">
+            <div id="types">
+              <h1>types</h1>
+            </div>
+            <div id="make-model-year">
+              <span>make-model-year</span>
+            </div>
+          </div>
         </div>
       </div>
     </>

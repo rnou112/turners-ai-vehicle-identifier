@@ -9,31 +9,40 @@
     padding: 10px 20px;        
     border: none;             
     border-radius: 5px;        
-    cursor: pointer;          
-
+    cursor: pointer; 
 }
 
-#image-uploader{
-    margin-top:30px;
+#tab{
+    margin-top:50px;
+    width: 50%;
+    height: 50px;
+    background-color:var(--color-primary);
+    color:var(--text-on-primary);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
 }
 
-#input-group {
-  display: flex;
-  align-items: flex-start;
-  margin: 36px 0px 24px 40px;
+#outer{
+    background-color:var(--color-primary);
+    padding: 10px;
 }
 
-#file-input {
-    display: none;
+#inner{
+    background-color:var(--bg);
+    padding: 20px;
+    display: flex;
+    gap:10px;
 }
 
-#file-label {
-    color:var(--text-h);
-    font-style: italic;
-    padding: 4px 6px;
-    width:300px;
-    border: 1px solid var(--border);
-    border-radius: 5px;  
-    cursor: pointer;
-    
+#types{
+    width:70%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#make-model-year{
+    width:30%;
 }
