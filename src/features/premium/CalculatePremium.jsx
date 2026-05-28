@@ -1,10 +1,14 @@
 import { useState } from 'react'
+
+import data from '../../data/data.json'
 import './CalculatePremium.css'
 
-
 function CalculatePremium() {
-  const [image, setImage] = useState(null);
-  const [showImage, setShowImage] = useState(false);
+  const [selectedType, setSelectedType] = useState("");
+
+  const handleTypeChange = (event) => {
+    setSelectedType(event.target.value);
+  };
 
   return (
     <>
@@ -20,7 +24,21 @@ function CalculatePremium() {
         <div id="outer">
           <div id="inner">
             <div id="types">
-              <h1>types</h1>
+              {data.types.map((type, index) => (
+                <div id="item" key={index}>
+                  <img src={`/src/assets/types/${type}.png`} />             
+                  <label>
+                    <input
+                      type="radio"
+                      name="typesGroup" 
+                      value={type}
+                      checked={selectedType === type}
+                      onChange={handleTypeChange}
+                    />
+                    {type}
+                  </label>
+                </div>
+              ))}
             </div>
             <div id="make-model-year">
               <span>make-model-year</span>
