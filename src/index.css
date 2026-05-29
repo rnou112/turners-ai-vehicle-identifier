@@ -4,10 +4,10 @@
   --btn-bg:#B71234;
   --text: #151416;
   --text-h: #40413f;
+  --text-place:rgb(175, 172, 172);
   --bg: #fff;
   --border: #dbd9dd;
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --border-dark:rgb(192, 186, 186);
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;

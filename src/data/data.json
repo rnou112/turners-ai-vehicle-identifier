@@ -1,3 +1,21 @@
 {
-    "types":["Convertible","Wagon","Utility","Coupe","Hatchback","Van","Sedan","SUV"]
+    "types":["Convertible","Wagon","Utility","Coupe","Hatchback","Van","Sedan","SUV"],
+   "makes":[
+        {"name":"Alfa Romeo","models":["Giulietta"]},
+        {"name":"Audi","models":["A1","A3","A4","A6","Q2","Q3","Q5","Q7","RS Q3","S7","S8","TT"]},
+        {"name":"Austin","models":[]},
+        {"name":"BMW","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]},
+        {"name":"MAK","models":[]}        
+    ]
+
 }

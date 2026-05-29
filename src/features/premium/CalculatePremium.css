@@ -3,15 +3,6 @@
     flex-direction: column;   
 }
 
-#container button {
-    background-color: var(--btn-bg);
-    color: var(--border);          
-    padding: 10px 20px;        
-    border: none;             
-    border-radius: 5px;        
-    cursor: pointer; 
-}
-
 #tab{
     margin-top:50px;
     width: 50%;
@@ -32,11 +23,27 @@
 
 #inner{
     background-color:var(--bg);
-    padding: 20px 14px;
+    padding: 26px 14px;
     display: flex;
     gap:10px;
+    button,.label-button{
+        background-color: var(--btn-bg);
+        color: var(--border);          
+        padding: 10px;        
+        border: none;  
+        border-top-left-radius: 0px; 
+        border-bottom-left-radius: 0px;          
+        border-top-right-radius: 5px;    
+        border-bottom-right-radius: 5px;     
+        cursor: pointer; 
+        display: flex;           
+        justify-content: center;     
+        align-items: center;  
+        height:12px;
+    }
 }
 
+/* Left section */
 #types{
     width:70%;
     display: flex;
@@ -68,6 +75,59 @@
    
 }
 
-#make-model-year{
-    width:30%;
+#vertical-line{
+    border-left: 1px solid var(--border-dark);
 }
+
+/* Right section */
+#right-section{
+    width:30%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 8px 0px 20px;
+    span:not(#place){
+        padding-top:10px;
+        font-size:14px;
+        font-weight: 500;
+        display: block;
+    }   
+}
+
+#image-uploader{
+    display: flex; 
+    align-items: center;  
+    #place{
+        flex-grow: 1;
+        box-sizing:border-box;
+        font-size:14px;
+        padding:5px;
+        height:32px;
+        border: 1px solid var(--border-dark);
+        color:var(--text-place);
+    }
+}
+
+/*
+#make{
+    background-color:lightblue;
+}
+#model{
+    background-color:lightcoral;
+}
+    */
+
+#year{
+    input[type="text"] {
+        width:100px;
+        height:22px;
+        display: block;
+        border: 1px solid var(--border-dark);
+    }
+}
+
+.center {
+  display: flex;          
+  justify-content: center;     
+  align-items: center;  
+}
+
