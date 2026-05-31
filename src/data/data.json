@@ -1,21 +1,254 @@
 {
-    "types":["Convertible","Wagon","Utility","Coupe","Hatchback","Van","Sedan","SUV"],
+   "types":["Convertible","Wagon","Utility","Coupe","Hatchback","Van","Sedan","SUV"],
    "makes":[
-        {"name":"Alfa Romeo","models":["Giulietta"]},
-        {"name":"Audi","models":["A1","A3","A4","A6","Q2","Q3","Q5","Q7","RS Q3","S7","S8","TT"]},
-        {"name":"Austin","models":[]},
-        {"name":"BMW","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]},
-        {"name":"MAK","models":[]}        
+        {
+            "name":"Alfa Romeo",
+            "models":["Giulietta"]},
+        {
+            "name":"Audi",
+            "models":["A1","A3","A4","A6","Q2","Q3","Q5","Q7","RS Q3","S7","S8","TT","PB 18"]},
+        {
+            "name": "Austin",
+            "models": [
+                "Austin 7",
+                "Austin A30",
+                "Austin A35",
+                "Austin A40",
+                "Austin A50 Cambridge",
+                "Austin A55 Cambridge",
+                "Austin A60 Cambridge",
+                "Austin A70 Hampshire",
+                "Austin A90 Atlantic",
+                "Austin A95 Westminster",
+                "Austin A105 Westminster",
+                "Austin 1100/1300 (ADO16)",
+                "Austin 1800 (Landcrab)",
+                "Austin Allegro",
+                "Austin Maxi",
+                "Austin Maestro",
+                "Austin Montego",
+                "Austin Princess",
+                "Austin Healey 100",
+                "Austin Healey 3000",
+                "Austin Metro",
+                "Austin Mini"
+            ]
+        },
+        {
+            "name": "BMW",
+            "models": [
+                "1 Series",
+                "2 Series",
+                "3 Series",
+                "4 Series",
+                "5 Series",
+                "7 Series",
+                "8 Series",
+                "X1",
+                "X2",
+                "X3",
+                "X4",
+                "X5",
+                "X6",
+                "X7",
+                "XM",
+                "Z4",
+                "i3",
+                "i4",
+                "i5",
+                "i7",
+                "i8",
+                "iX",
+                "iX1",
+                "iX3"
+            ]
+        },
+        {
+            "name": "Cadillac",
+            "models": [
+                "CT4",
+                "CT5",
+                "CT6",
+                "XT4",
+                "XT5",
+                "XT6",
+                "Escalade",
+                "Escalade ESV",
+                "Lyriq",
+                "Celestiq",
+                "ELR",
+                "SRX",
+                "ATS",
+                "CTS",
+                "DTS",
+                "STS"
+            ]
+        },
+        {
+            "name": "Chery",
+            "models": [
+            "Tiggo 2",
+            "Tiggo 3",
+            "Tiggo 4",
+            "Tiggo 7",
+            "Tiggo 8",
+            "Tiggo 8 Pro",
+            "Arrizo 5",
+            "Arrizo 6",
+            "Arrizo 8",
+            "Omoda 5",
+            "Omoda E5",
+            "QQ Ice Cream",
+            "eQ1",
+            "eQ7"
+            ]
+            },
+        {
+            "name": "Chevrolet",
+            "models": [
+                "Spark",
+                "Aveo",
+                "Cruze",
+                "Malibu",
+                "Impala",
+                "Camaro",
+                "Corvette",
+                "Trax",
+                "Trailblazer",
+                "Equinox",
+                "Blazer",
+                "Traverse",
+                "Tahoe",
+                "Suburban",
+                "Colorado",
+                "Silverado",
+                "Bolt EV",
+                "Bolt EUV"
+            ]
+        },
+        {
+            "name": "Citroen",
+            "models": [
+                "C1",
+                "C2",
+                "C3",
+                "C3 Aircross",
+                "C4",
+                "C4 Cactus",
+                "C4 X",
+                "C5",
+                "C5 Aircross",
+                "Berlingo",
+                "Dispatch",
+                "SpaceTourer",
+                "DS3",
+                "DS4",
+                "DS5"
+            ]
+        },
+        {
+            "name": "Cupra",
+            "models": [
+                "Leon",
+                "Leon Sportstourer",
+                "Ateca",
+                "Formentor",
+                "Born",
+                "Tavascan"
+            ]
+        },
+        {
+            "name": "Daihatsu",
+            "models": [
+                "Mira",
+                "Cuore",
+                "Charade",
+                "Sirion",
+                "Terios",
+                "Rocky",
+                "Hijet",
+                "Move",
+                "Tanto",
+                "Copen"
+            ]
+        },
+        {
+            "name": "Dodge",
+            "models": [
+                "Charger",
+                "Challenger",
+                "Durango",
+                "Journey",
+                "Hornet",
+                "Caravan",
+                "Ram 1500",
+                "Ram 2500",
+                "Viper",
+                "Dart"
+            ]
+        },
+        {
+            "name": "Fiat",
+            "models": [
+                "500",
+                "500X",
+                "500L",
+                "Panda",
+                "Tipo",
+                "Punto",
+                "Doblo",
+                "Fiorino",
+                "Uno",
+                "Strada"
+            ]
+        },
+        {
+            "name": "Ford",
+            "models": [
+                "Fiesta",
+                "Focus",
+                "Mondeo",
+                "Mustang",
+                "Escape",
+                "Kuga",
+                "Edge",
+                "Everest",
+                "Explorer",
+                "Ranger",
+                "F-150",
+                "Transit",
+                "Bronco",
+                "Maverick",
+                "EcoSport"
+            ]
+        },
+        {
+            "name": "Foton",
+            "models": [
+                "Tunland",
+                "Tunland G7",
+                "Tunland EV",
+                "View CS2",
+                "View CS2L",
+                "View CS2 EV",
+                "Aumark",
+                "Auman"
+            ]
+        },
+        {
+            "name": "Great Wall",
+            "models": [
+                "Cannon (Ute)",
+                "Cannon X",
+                "Cannon Vanta",
+                "Steed",
+                "V240",
+                "X240",
+                "Haval H2",
+                "Haval H6",
+                "Haval Jolion",
+                "Haval Big Dog"
+            ]
+        }      
     ]
-
 }
