@@ -26,3 +26,6 @@ dist-ssr
 # Ignore all .env files at any level
 .env
 **/.env
+
+# Upload folders
+uploads/
