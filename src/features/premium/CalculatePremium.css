@@ -107,15 +107,6 @@
     }
 }
 
-/*
-#make{
-    background-color:lightblue;
-}
-#model{
-    background-color:lightcoral;
-}
-    */
-
 #year{
     input[type="text"] {
         width:100px;
@@ -123,11 +114,5 @@
         display: block;
         border: 1px solid var(--border-dark);
     }
-}
-
-.center {
-  display: flex;          
-  justify-content: center;     
-  align-items: center;  
 }
 
