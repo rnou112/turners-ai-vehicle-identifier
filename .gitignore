@@ -29,3 +29,6 @@ dist-ssr
 
 # Upload folders
 uploads/
+# Wrangler
+.wrangler
+.dev.vars
